@@ -6,7 +6,7 @@
 
 source 'https://rubygems.org'
 
-gem 'rails',        '5.1.6'
+gem 'rails',        '7.0.1'
 gem 'bcrypt',       '3.1.12'
 gem 'faker',          '1.7.3'
 gem 'carrierwave',             '1.2.2'
@@ -48,7 +48,7 @@ group :test do
 end
 
 group :production do
-  gem 'pg', '1.3.5' #updated pg in Dec 21
+  gem 'pg', '1.3.5' #updated pg in Dec 22
   gem 'fog', '1.42'
 end
 
